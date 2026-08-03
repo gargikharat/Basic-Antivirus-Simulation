@@ -31,7 +31,7 @@ The antivirus follows these steps:
 
 ### Detection Flow
 
-```text
+text
 File
   ↓
 Generate SHA-256 Hash
@@ -74,7 +74,7 @@ Detected files are handled through the quarantine mechanism so that they can be 
 
 ## 📁 Project Structure
 
-```text
+text
 Basic-Antivirus-Simulation/
 │
 ├── Source Code/
@@ -103,7 +103,7 @@ Basic-Antivirus-Simulation/
 4. Configure the file paths in `antivirus.py` according to your local project location.
 5. Run the Python program:
 
-```bash
+bash
 python antivirus.py
 
 ## 🧪 Testing & Results
