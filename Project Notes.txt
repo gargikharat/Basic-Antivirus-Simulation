@@ -1,0 +1,96 @@
+Project Name:
+Basic Antivirus Simulation
+
+Objective:
+To develop a Python-based antivirus simulation that scans files, generates file hashes, compares them with known malware signatures, and identifies potentially malicious files.
+
+Tools Required:
+Python 3
+hashlib library
+os library
+shutil library
+VS Code
+
+Concepts Covered:
+Cryptographic Hashing
+Signature-Based Detection
+File Scanning
+Quarantine Mechanism
+Security Automation
+
+Expected Output:
+Scan files in a folder
+Generate file hashes
+Compare hashes with malware signatures
+Flag suspicious files
+Move malicious files to quarantine folder
+
+Day 1: June 2,2026
+
+What is A Hash?
+Hashing
+
+A hash is a unique fingerprint of a file.
+Even a tiny change in a file creates a completely different hash.
+Antivirus software uses hashes to identify known malware.
+
+Example:
+
+File: hello.txt
+
+SHA-256 Hash:
+2cf24dba5fb0a30e...
+
+
+Day 2: June 3, 2026
+Task Completed:
+
+Created sample.txt inside source_files folder.
+Learned how SHA-256 hashing works.
+Generated hash value for a file.
+Understood that even a small change in file contents creates a completely different hash.
+Fixed file path errors in Python.
+
+Outcome:
+Successfully calculated SHA-256 hash of a file using Python hashlib.h
+
+
+Day 3: June 4, 2026
+Task Completed:
+
+Created malware signature database (malware_hashes.txt).
+Compared generated file hashes with stored malware signatures.
+Implemented malware detection logic using Python.
+Tested the scanner by modifying the file contents.
+
+Observation:
+
+A single character change completely altered the SHA-256 hash.
+The modified file was no longer detected because its new hash was not present in the signature database.
+
+Concept Learned:
+
+Signature-Based Malware Detection
+SHA-256 Hashing
+Avalanche Effect
+
+Day 4: June 5,2026
+Day 4 Progress
+
+- Learned os.listdir()
+- Learned os.path.join()
+- Learned file scanning using loops
+- Generated hashes for multiple files
+- Compared hashes with malware signatures
+- Successfully detected infected files
+
+Day 5: June 6,2026
+Status: Completed
+
+Skills Learned:
+
+Python file handling
+SHA-256 hashing
+Malware signature detection
+Folder scanning
+Quarantine mechanism
